@@ -29,6 +29,7 @@ jobs:
           set -euo pipefail
           mkdir -p dist
           cp index.html sw.js manifest.webmanifest icon-192.png icon-512.png know-icon-192.png know-icon-512.png dist/
+          node tests/search.cjs
           node --check dist/sw.js
           node -e 'const fs=require("fs"); const s=fs.readFileSync("dist/index.html","utf8"); const m=s.match(/<script>([\s\S]*?)<\/script>/); if(!m) throw Error("missing script"); new Function(m[1]); JSON.parse(fs.readFileSync("dist/manifest.webmanifest","utf8"));'
       - name: Direct deployment to existing Pages project
