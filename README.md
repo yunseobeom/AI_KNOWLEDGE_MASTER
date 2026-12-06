@@ -1,9 +1,8 @@
 # KNOW
 
-Version: v0.5.0
+Version: v0.6.0
 
-- Known AI search typo correction, bounded query expansion and title-based relevance ranking, year tie-break.
-- Korean bookstore links (external search only); no Korean bookstore API or automatic AI integration claimed.
-- Book cover metadata, optional Open Library description lookup, source-limited ChatGPT study prompt and manual note workflow.
-- Existing localStorage keys, backup history, production URL preserved.
-- Direct Pages deployment workflow verified for v0.4.2; v0.5.0 pending deployment checks. Google Books 429 may persist.
+- Broad AI search diversity penalty and publication-year tie-break; topic normalization and 10-minute matching result reuse with manual bypass.
+- Optional Korean/English Wikipedia introduction search, attribution and manual AI learning handoff. External open research/book/official guide links are discovery only; live endpoints not verified by unit tests.
+- No automatic AI or licensed book full-text acquisition; buying ebooks is optional. Existing localStorage keys and production URL retained.
+- Deployment and unit checks run in GitHub Actions.
