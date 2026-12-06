@@ -1,8 +1,8 @@
 # KNOW
 
-Version: v0.6.2
+Version: v0.6.3
 
-- Mobile-first editorial UI: warm paper background, forest-green accents, structured home, line icons, readable cards and accessible navigation.
-- Existing topic search, exact book lookup, free resources, manual AI learning, backup/restore and localStorage keys retained.
-- No new icon assets, external fonts or API costs. Existing PWA identity retained.
-- Added structural UI binding checks to existing search tests. Visual/iPhone verification remains separate.
+- Local single-study draft with resume card, text/source/goal preservation and explicit reset; included in JSON backup/restore. Drafts are not cloud-synced. Local storage quota can limit large files.
+- Optional existing notes inclusion in text-analysis prompts (default off); attachment prompt provenance distinguished from text source scope.
+- Existing PWA identity, local storage key, topic/book search and free resource features retained.
+- Static syntax, search and UI binding checks plus draft normalization tests. Actual iPhone interaction and external API checks remain separate.
